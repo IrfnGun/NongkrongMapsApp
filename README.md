@@ -8,7 +8,7 @@ NongkrongMaps adalah aplikasi direktori dan penjelajah tempat nongkrong di Kota 
 
 | Splash Screen | Login | Register | Peta |
 | :---: | :---: | :---: | :---: |
-| ![Splash Screen](screenshots/Splash_Scree.png) | ![Login](screenshots/Login.png) | ![Register](screenshots/Register.png) | ![Peta](screenshots/Peta.png) |
+| ![Splash Screen](screenshots/Splash_Screen.png) | ![Login](screenshots/Login.png) | ![Register](screenshots/Register.png) | ![Peta](screenshots/Peta.png) |
 
 | Daftar Tempat | Detail Tempat | About |
 | :---: | :---: | :---: |
